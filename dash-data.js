@@ -1900,6 +1900,20 @@
 
 	const OPEN = [
 	{
+		"title": "Fix misleading error copy on the admin NoMatch screen",
+		"repo": "woocommerce/woocommerce",
+		"number": 67779,
+		"url": "https://github.com/woocommerce/woocommerce/pull/67779",
+		"area": "Other admin",
+		"flagged": false,
+		"authors": [
+			"filipe"
+		],
+		"reviewers": [],
+		"status": "Open",
+		"ts": 1796038297000
+	},
+	{
 		"title": "Prototype: Features for AI assistants switch, suggested from AI shopping health",
 		"repo": "woocommerce/woocommerce",
 		"number": 71365,
@@ -1982,20 +1996,6 @@
 		"reviewers": [],
 		"status": "Draft",
 		"ts": 1792993045000
-	},
-	{
-		"title": "Fix misleading error copy on the admin NoMatch screen",
-		"repo": "woocommerce/woocommerce",
-		"number": 67779,
-		"url": "https://github.com/woocommerce/woocommerce/pull/67779",
-		"area": "Other admin",
-		"flagged": false,
-		"authors": [
-			"filipe"
-		],
-		"reviewers": [],
-		"status": "Open",
-		"ts": 1792687235000
 	},
 	{
 		"title": "Name the conflicting product in SKU uniqueness errors",
@@ -2496,7 +2496,7 @@
 ];
 
 	const DATA_META = {
-	"updatedAt": "2026-11-30T05:55:56.851Z"
+	"updatedAt": "2026-11-30T18:17:39.822Z"
 };
 
 	function person(id) {
