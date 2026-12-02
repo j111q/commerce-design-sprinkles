@@ -77,6 +77,20 @@
 
 	const MERGED = [
 	{
+		"title": "Fix misleading error copy on the admin NoMatch screen",
+		"repo": "woocommerce/woocommerce",
+		"number": 67779,
+		"url": "https://github.com/woocommerce/woocommerce/pull/67779",
+		"area": "Other admin",
+		"flagged": false,
+		"authors": [
+			"filipe"
+		],
+		"reviewers": [],
+		"ts": 1796183356000,
+		"fresh": true
+	},
+	{
 		"title": "Keep the \"+N more\" badge on the same line to even out Analytics rows",
 		"repo": "woocommerce/woocommerce",
 		"number": 67765,
@@ -1900,20 +1914,6 @@
 
 	const OPEN = [
 	{
-		"title": "Fix misleading error copy on the admin NoMatch screen",
-		"repo": "woocommerce/woocommerce",
-		"number": 67779,
-		"url": "https://github.com/woocommerce/woocommerce/pull/67779",
-		"area": "Other admin",
-		"flagged": false,
-		"authors": [
-			"filipe"
-		],
-		"reviewers": [],
-		"status": "Open",
-		"ts": 1796038297000
-	},
-	{
 		"title": "Prototype: Features for AI assistants switch, suggested from AI shopping health",
 		"repo": "woocommerce/woocommerce",
 		"number": 71365,
@@ -1925,7 +1925,7 @@
 		],
 		"reviewers": [],
 		"status": "Draft",
-		"ts": 1795769251000
+		"ts": 1796114820000
 	},
 	{
 		"title": "Prototype: AI access settings on Site visibility",
@@ -2076,7 +2076,7 @@
 	},
 	{
 		"name": "Other admin",
-		"count": 34
+		"count": 35
 	},
 	{
 		"name": "Shipping",
@@ -2129,14 +2129,14 @@
 ];
 
 	const TOTALS = {
-	"merged": 130,
+	"merged": 131,
 	"surfaces": 14,
 	"repos": 3,
 	"since": "April 2026",
 	"mergedFlagged": 42,
-	"mergedPublic": 88,
+	"mergedPublic": 89,
 	"privateMerged": 5,
-	"privateUpdated": "2026-11-30",
+	"privateUpdated": "2026-12-02",
 	"internalMerged": 226
 };
 
@@ -2153,9 +2153,9 @@
 		"login": "chihsuan",
 		"avatar": "https://avatars.githubusercontent.com/u/4344253?u=893568c74d526595be65e1748b2fde2626a185f2&v=4",
 		"url": "https://github.com/chihsuan",
-		"reviewedPrs": 13,
-		"approvals": 13,
-		"latestAt": "2026-10-16T05:52:26.000Z"
+		"reviewedPrs": 14,
+		"approvals": 14,
+		"latestAt": "2026-12-02T03:34:09.000Z"
 	},
 	{
 		"login": "ayushpahwa",
@@ -2496,7 +2496,7 @@
 ];
 
 	const DATA_META = {
-	"updatedAt": "2026-11-30T19:52:48.910Z"
+	"updatedAt": "2026-12-02T03:50:59.803Z"
 };
 
 	function person(id) {
