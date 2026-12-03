@@ -32,7 +32,7 @@
 		"color": "#533582",
 		"fg": "#fff",
 		"privateMerged": 0,
-		"internalMerged": 1
+		"internalMerged": 4
 	},
 	{
 		"id": "jana",
@@ -62,7 +62,7 @@
 		"color": "#2271B1",
 		"fg": "#fff",
 		"privateMerged": 0,
-		"internalMerged": 161
+		"internalMerged": 202
 	}
 ];
 
@@ -2136,8 +2136,8 @@
 	"mergedFlagged": 42,
 	"mergedPublic": 89,
 	"privateMerged": 5,
-	"privateUpdated": "2026-12-02",
-	"internalMerged": 226
+	"privateUpdated": "2026-12-03",
+	"internalMerged": 270
 };
 
 	const KUDOS = [
@@ -2496,7 +2496,7 @@
 ];
 
 	const DATA_META = {
-	"updatedAt": "2026-12-02T03:50:59.803Z"
+	"updatedAt": "2026-12-03T02:01:12.056Z"
 };
 
 	function person(id) {
