@@ -88,7 +88,7 @@
 		],
 		"reviewers": [],
 		"ts": 1796183356000,
-		"fresh": true
+		"fresh": false
 	},
 	{
 		"title": "Keep the \"+N more\" badge on the same line to even out Analytics rows",
@@ -2496,7 +2496,7 @@
 ];
 
 	const DATA_META = {
-	"updatedAt": "2026-12-05T00:34:53.802Z"
+	"updatedAt": "2026-12-05T15:07:56.452Z"
 };
 
 	function person(id) {
