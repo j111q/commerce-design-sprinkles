@@ -1914,6 +1914,20 @@
 
 	const OPEN = [
 	{
+		"title": "[Prototype] Purple in Customize your store, v2 (do not merge)",
+		"repo": "woocommerce/woocommerce",
+		"number": 70718,
+		"url": "https://github.com/woocommerce/woocommerce/pull/70718",
+		"area": "Other admin",
+		"flagged": false,
+		"authors": [
+			"poli"
+		],
+		"reviewers": [],
+		"status": "Draft",
+		"ts": 1797364742000
+	},
+	{
 		"title": "Prototype: Features for AI assistants switch, suggested from AI shopping health",
 		"repo": "woocommerce/woocommerce",
 		"number": 71365,
@@ -1954,20 +1968,6 @@
 		"reviewers": [],
 		"status": "Open",
 		"ts": 1794310858000
-	},
-	{
-		"title": "[Prototype] Purple in Customize your store, v2 (do not merge)",
-		"repo": "woocommerce/woocommerce",
-		"number": 70718,
-		"url": "https://github.com/woocommerce/woocommerce/pull/70718",
-		"area": "Other admin",
-		"flagged": false,
-		"authors": [
-			"poli"
-		],
-		"reviewers": [],
-		"status": "Draft",
-		"ts": 1793959622000
 	},
 	{
 		"title": "Add stock notification emails as WC_Email classes",
@@ -2136,7 +2136,7 @@
 	"mergedFlagged": 42,
 	"mergedPublic": 89,
 	"privateMerged": 5,
-	"privateUpdated": "2026-12-15",
+	"privateUpdated": "2026-12-16",
 	"internalMerged": 270
 };
 
@@ -2496,7 +2496,7 @@
 ];
 
 	const DATA_META = {
-	"updatedAt": "2026-12-15T13:40:16.830Z"
+	"updatedAt": "2026-12-16T02:44:39.064Z"
 };
 
 	function person(id) {
