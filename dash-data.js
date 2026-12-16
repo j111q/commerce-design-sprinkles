@@ -1925,7 +1925,7 @@
 		],
 		"reviewers": [],
 		"status": "Draft",
-		"ts": 1797364742000
+		"ts": 1797424114000
 	},
 	{
 		"title": "Prototype: Features for AI assistants switch, suggested from AI shopping health",
@@ -2496,7 +2496,7 @@
 ];
 
 	const DATA_META = {
-	"updatedAt": "2026-12-16T08:20:44.266Z"
+	"updatedAt": "2026-12-16T20:43:59.832Z"
 };
 
 	function person(id) {
