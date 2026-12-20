@@ -2496,7 +2496,7 @@
 ];
 
 	const DATA_META = {
-	"updatedAt": "2026-12-19T20:50:42.102Z"
+	"updatedAt": "2026-12-20T03:29:13.398Z"
 };
 
 	function person(id) {
