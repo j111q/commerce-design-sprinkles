@@ -1914,6 +1914,20 @@
 
 	const OPEN = [
 	{
+		"title": "Add Newer / Older order navigation to the Order edit page header",
+		"repo": "woocommerce/woocommerce",
+		"number": 64711,
+		"url": "https://github.com/woocommerce/woocommerce/pull/64711",
+		"area": "Orders",
+		"flagged": false,
+		"authors": [
+			"jana"
+		],
+		"reviewers": [],
+		"status": "Open",
+		"ts": 1797846644000
+	},
+	{
 		"title": "[Prototype] Purple in Customize your store, v2 (do not merge)",
 		"repo": "woocommerce/woocommerce",
 		"number": 70718,
@@ -1954,20 +1968,6 @@
 		"reviewers": [],
 		"status": "Draft",
 		"ts": 1795538053000
-	},
-	{
-		"title": "Add Newer / Older order navigation to the Order edit page header",
-		"repo": "woocommerce/woocommerce",
-		"number": 64711,
-		"url": "https://github.com/woocommerce/woocommerce/pull/64711",
-		"area": "Orders",
-		"flagged": false,
-		"authors": [
-			"jana"
-		],
-		"reviewers": [],
-		"status": "Open",
-		"ts": 1794310858000
 	},
 	{
 		"title": "Add stock notification emails as WC_Email classes",
@@ -2496,7 +2496,7 @@
 ];
 
 	const DATA_META = {
-	"updatedAt": "2026-12-21T03:47:41.785Z"
+	"updatedAt": "2026-12-21T14:06:12.663Z"
 };
 
 	function person(id) {
