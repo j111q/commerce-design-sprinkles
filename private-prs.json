@@ -1,5 +1,5 @@
 {
-	"lastUpdated": "2026-12-22",
+	"lastUpdated": "2026-12-23",
 	"byDesigner": {
 		"j111q": 0,
 		"annchichi": 5,
@@ -10,13 +10,13 @@
 	},
 	"total": 5,
 	"internalByDesigner": {
-		"j111q": 64,
+		"j111q": 104,
 		"annchichi": 0,
-		"poligilad-auto": 4,
+		"poligilad-auto": 22,
 		"JanaMW27": 0,
-		"verofasulo": 0,
-		"keoshi": 202
+		"verofasulo": 9,
+		"keoshi": 263
 	},
-	"internalTotal": 270,
-	"internalUpdated": "2026-12-03"
+	"internalTotal": 398,
+	"internalUpdated": "2026-12-23"
 }
