@@ -12,7 +12,7 @@
 		"color": "#7F54B3",
 		"fg": "#fff",
 		"privateMerged": 0,
-		"internalMerged": 64
+		"internalMerged": 104
 	},
 	{
 		"id": "ann",
@@ -32,7 +32,7 @@
 		"color": "#533582",
 		"fg": "#fff",
 		"privateMerged": 0,
-		"internalMerged": 4
+		"internalMerged": 22
 	},
 	{
 		"id": "jana",
@@ -52,7 +52,7 @@
 		"color": "#E84A9C",
 		"fg": "#fff",
 		"privateMerged": 0,
-		"internalMerged": 0
+		"internalMerged": 9
 	},
 	{
 		"id": "filipe",
@@ -62,7 +62,7 @@
 		"color": "#2271B1",
 		"fg": "#fff",
 		"privateMerged": 0,
-		"internalMerged": 202
+		"internalMerged": 263
 	}
 ];
 
@@ -2136,8 +2136,8 @@
 	"mergedFlagged": 42,
 	"mergedPublic": 89,
 	"privateMerged": 5,
-	"privateUpdated": "2026-12-22",
-	"internalMerged": 270
+	"privateUpdated": "2026-12-23",
+	"internalMerged": 398
 };
 
 	const KUDOS = [
@@ -2496,7 +2496,7 @@
 ];
 
 	const DATA_META = {
-	"updatedAt": "2026-12-22T18:41:42.060Z"
+	"updatedAt": "2026-12-23T02:01:14.407Z"
 };
 
 	function person(id) {
