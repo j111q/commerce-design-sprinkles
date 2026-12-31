@@ -1510,7 +1510,7 @@
 		"number": 64706,
 		"url": "https://github.com/woocommerce/woocommerce/pull/64706",
 		"area": "Products & catalog",
-		"flagged": true,
+		"flagged": false,
 		"authors": [
 			"veronica"
 		],
@@ -2133,8 +2133,8 @@
 	"surfaces": 14,
 	"repos": 3,
 	"since": "April 2026",
-	"mergedFlagged": 42,
-	"mergedPublic": 89,
+	"mergedFlagged": 41,
+	"mergedPublic": 90,
 	"privateMerged": 5,
 	"privateUpdated": "2026-12-30",
 	"internalMerged": 398
@@ -2496,7 +2496,7 @@
 ];
 
 	const DATA_META = {
-	"updatedAt": "2026-12-30T23:38:45.644Z"
+	"updatedAt": "2026-12-31T04:52:24.838Z"
 };
 
 	function person(id) {
